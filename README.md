@@ -41,13 +41,21 @@ python -m pip install Metaphone
 
 ## Running the project
 
-Run the analysis script:
+Python 3 is required.
 
-```bash
-python analyze_records.py
-```
+Install the dependency:
 
-This compares customer records from `customer-records.csv` and displays the most similar pairs.
+    python -m pip install Metaphone
+
+To compare any two customer records:
+
+    python compare_two.py R0002 R0142
+
+Replace the IDs with any two record IDs from the CSV file.
+
+To display the top 20 most similar pairs:
+
+    python analyze_records.py
 
 ## Selected different-person pair
 
